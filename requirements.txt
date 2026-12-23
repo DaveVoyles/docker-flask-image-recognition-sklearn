@@ -5,4 +5,4 @@ numpy==2.2.6
 Pillow==11.2.1
 scikit-learn==1.6.1
 scipy==1.15.3
-requests==2.32.3
+requests==2.33.0
